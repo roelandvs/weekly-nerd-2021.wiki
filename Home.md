@@ -3,8 +3,12 @@
 - [Vraag]()
 - [Notes]()
 
-## Weekly Nerd 1
+## Weekly Nerd 2
 - [Artikel]()
 - [Vraag]()
 - [Notes]()
 
+## Weekly Nerd 3
+- [Artikel]()
+- [Vraag]()
+- [Notes]()
