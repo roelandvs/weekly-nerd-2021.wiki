@@ -17,7 +17,7 @@ Many people will probably answer I wouldn't call myself a frontend developer but
 
 <br/>
 
-## Do you recognise biases in the workplace as a problem? Should this change? In what kind of team do you see yourself working?
+## 2. Do you recognise biases in the workplace as a problem? Should this change? In what kind of team do you see yourself working?
 I think my experience in the workplace might just be very different from other people. In the small-medium sized company I have worked for there wasn't a typical all white male group. This was because I worked for a company that focusses on African start-ups and helps them build a bigger network. So the team was very diverse ethnically, but within the development there were exclusively males. So even a company that focusses on Africa is within the development team not completely diverse.
 
 I think it is a very important subject. The biases we should care about shouldn't just include racism or sexism, but should also include people with disabilities. This became very clear during this minor. I couldn't imagine the problems that my target person experienced, and I think this will be the exact same way with women or people of color. So yes, biases in the workplace (and outside the workplace) are a real problem. Diversity in a workplace are very important for creating an application that includes as many people as possible.
@@ -26,7 +26,7 @@ How this could change is of course a very difficult problem. Otherwise we would 
 
 <br/>
 
-## De Meesterproef Vakken
+## 3. De Meesterproef Vakken
 
 ## Web App from Scratch
 WAFS was a hard needed refreshment of my JS and NodeJS skills. I really learned the difference between client side and server side development during this course. I think this was a great course to start the minor.
