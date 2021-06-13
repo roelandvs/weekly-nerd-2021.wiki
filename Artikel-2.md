@@ -23,4 +23,9 @@ In this layer you start to add CSS to the HTML. With CSS you can make the site m
 
 
 ## The pleasurable layer
-In this layer you start to make the experience 
+In this layer you start to make the experience more pleasurable for the user by removing any friction and making the experience better. In the form I added a progress bar that satisfyingly animates, split the form in more clear steps, added local storage to remember the user input if they leave and I added more clear error messages to help the user. 
+
+![Screenshot 2021-06-13 at 17 27 11](https://user-images.githubusercontent.com/59770136/121813532-a57e8a80-cc6c-11eb-8cea-11de0372e570.png)
+
+## So why should you use PE?
+Progressive Enhancement is so great because you make your application available to as many people as possible. You also get a clear view of the goal of your application by making the goal accomplishable with just HTML. You may think: my target group all have access to great internet so why make it available for bad internet? But someone may use their 3G/4G to view your site, or maybe your server has an error and the JS doesn't get served. You're not hurting anyone by making your site rock solid. 
