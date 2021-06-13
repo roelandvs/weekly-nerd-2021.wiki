@@ -11,12 +11,13 @@ Frontend development, or tech in general never stops evolving while there is alr
 
 ## How to handle imposter syndrome?
 ### Embrace it
+You need to understand that the feeling never truly goes away. As a developer you are constantly learning, and that's just a part of being a developer. It is impossible to know every tool, language etc. You need to embrace that you will never know everything about frontend, and you can't be the perfect developer.
 
 ### Look at your accomplishments
+This point puts everything in perspective for me. If I look at what I already learnt instead of what there is to learn I'm impressed. You're constantly learning and if you don't look back you don't realise how far you've come already. It is important to keep track of your achievements.
 
 ### Stop comparing yourself to others
-
-
+This point is one of the hardest for me. You shouldn't constantly compare yourself to others, and certainly not without realising that he or she once was at the same level as you are, and struggled hard to get to the level that they are now. The person you should compare yourself to is you past self.
 
 #### Sources
 https://www.parkersoftware.com/blog/developer-impostor-syndrome-why-you-feel-like-a-fake/
