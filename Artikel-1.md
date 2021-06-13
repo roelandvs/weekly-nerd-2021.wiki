@@ -21,5 +21,7 @@ This point is one of the hardest for me. You shouldn't constantly compare yourse
 
 #### Sources
 [Why you feel like a fake](https://www.parkersoftware.com/blog/developer-impostor-syndrome-why-you-feel-like-a-fake/)
+
 [Programmer Imposter Syndrome: 6 Ways to Get Over Yours](https://www.codingdojo.com/blog/programmer-imposter-syndrome)
+
 [Why Do Software Developers Suffer From Imposter Syndrome?](https://medium.com/@rajeefmk/why-does-software-developers-suffer-from-imposter-syndrome-ccf961d0c29a)
