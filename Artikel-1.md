@@ -20,6 +20,6 @@ This point puts everything in perspective for me. If I look at what I already le
 This point is one of the hardest for me. You shouldn't constantly compare yourself to others, and certainly not without realising that he or she once was at the same level as you are, and struggled hard to get to the level that they are now. The person you should compare yourself to is you past self.
 
 #### Sources
-https://www.parkersoftware.com/blog/developer-impostor-syndrome-why-you-feel-like-a-fake/
-https://www.codingdojo.com/blog/programmer-imposter-syndrome
-https://medium.com/@rajeefmk/why-does-software-developers-suffer-from-imposter-syndrome-ccf961d0c29a
+[Why you feel like a fake](https://www.parkersoftware.com/blog/developer-impostor-syndrome-why-you-feel-like-a-fake/)
+[Programmer Imposter Syndrome: 6 Ways to Get Over Yours](https://www.codingdojo.com/blog/programmer-imposter-syndrome)
+[Why Do Software Developers Suffer From Imposter Syndrome?](https://medium.com/@rajeefmk/why-does-software-developers-suffer-from-imposter-syndrome-ccf961d0c29a)
