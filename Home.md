@@ -1,5 +1,5 @@
 ## Weekly Nerd 1
-- [Artikel]()
+- [Artikel](https://github.com/roelandvs/weekly-nerd-2021/wiki/Artikel-1)
 - [Vraag]()
 - [Notes]()
 
