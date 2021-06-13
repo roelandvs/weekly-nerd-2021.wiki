@@ -29,3 +29,7 @@ In this layer you start to make the experience more pleasurable for the user by 
 
 ## So why should you use PE?
 Progressive Enhancement is so great because you make your application available to as many people as possible. You also get a clear view of the goal of your application by making the goal accomplishable with just HTML. You may think: my target group all have access to great internet so why make it available for bad internet? But someone may use their 3G/4G to view your site, or maybe your server has an error and the JS doesn't get served. You're not hurting anyone by making your site rock solid. 
+
+## Sources
+- [Progressive Enhancement: What It Is, And How To Use It?](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+- [Understanding Progressive Enhancement](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
